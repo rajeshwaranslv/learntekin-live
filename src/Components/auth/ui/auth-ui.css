@@ -72,9 +72,8 @@
 .auth-ui-logo {
   width: 2.5rem;
   height: 2.5rem;
-  border-radius: 10px;
-  background: #ffffff;
-  object-fit: contain;
+  border-radius: 50%;
+  object-fit: cover;
 }
 
 .auth-ui-logo-title {

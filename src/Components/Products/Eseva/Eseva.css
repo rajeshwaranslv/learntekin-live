@@ -67,6 +67,85 @@
   line-height: 1.5;
 }
 
+/* ── Bottom WhatsApp enquiry ── */
+.eseva-whatsapp-section {
+  max-width: 1100px;
+  margin: 0 auto 32px;
+  padding: 14px 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  background: #ffffff;
+  border: 1px solid #dce9df;
+  border-left: 4px solid #25d366;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(26, 91, 49, 0.08);
+}
+.eseva-whatsapp-section-copy {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.eseva-whatsapp-section-copy > div {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.eseva-whatsapp-section-copy strong {
+  color: #173d27;
+  font-size: 14px;
+}
+.eseva-whatsapp-section-copy span:not(.eseva-whatsapp-icon) {
+  color: #64748b;
+  font-size: 13px;
+}
+.eseva-whatsapp-icon {
+  width: 38px;
+  height: 38px;
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #e8f8ee;
+  color: #25d366;
+  font-size: 20px;
+}
+.eseva-whatsapp-link,
+a.eseva-whatsapp-link,
+a.eseva-whatsapp-link:link,
+a.eseva-whatsapp-link:visited {
+  min-height: 42px;
+  padding: 10px 16px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  flex-shrink: 0;
+  border-radius: 8px;
+  background: rgba(37, 211, 102, 0.10);
+  color: #128c7e;
+  border: 1px solid rgba(37, 211, 102, 0.38);
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration: none;
+  box-shadow: 0 2px 8px rgba(37, 211, 102, 0.12);
+  transition: all 0.2s ease;
+}
+.eseva-whatsapp-link i {
+  font-size: 17px;
+}
+.eseva-whatsapp-link:hover,
+.eseva-whatsapp-link:focus-visible {
+  background: #25d366;
+  border-color: #25d366;
+  color: #ffffff;
+  transform: translateY(-3px);
+  box-shadow: 0 4px 16px rgba(37, 211, 102, 0.35);
+  text-decoration: none;
+}
+
 /* ── Steps indicator ── */
 .eseva-steps {
   display: flex;
@@ -116,6 +195,259 @@
   color: #d1d5db;
   font-size: 16px;
   padding: 0 4px;
+}
+
+/* ── eSeva tracking ── */
+.eseva-view-tabs {
+  max-width: 1100px;
+  margin: 24px auto 18px;
+  padding: 8px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+.eseva-view-tabs button {
+  height: 48px;
+  border: 1px solid #dce9df;
+  border-radius: 10px;
+  background: #fff;
+  color: #64748b;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: all 0.2s ease;
+}
+.eseva-view-tabs button:hover,
+.eseva-view-tabs button.active {
+  border-color: #1a5b31;
+  background: #eaf4ed;
+  color: #1a5b31;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(26, 91, 49, 0.10);
+}
+.eseva-tracking-page {
+  min-height: 360px;
+  margin: 18px auto 32px;
+}
+.eseva-tracking {
+  max-width: 1100px;
+  margin: 18px auto 0;
+  padding: 0 16px;
+}
+.eseva-tracking-form {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 14px 16px;
+  background: #fff;
+  border: 1px solid #dce9df;
+  border-left: 4px solid #1a5b31;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(26, 91, 49, 0.08);
+}
+.eseva-tracking-form > div:first-child {
+  display: flex;
+  flex-direction: column;
+  color: #173d27;
+}
+.eseva-tracking-form > div:first-child span {
+  color: #64748b;
+  font-size: 13px;
+}
+.eseva-tracking-controls {
+  display: flex;
+  gap: 8px;
+}
+.eseva-tracking-controls input {
+  min-width: 190px;
+  height: 42px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  padding: 0 12px;
+  outline: none;
+  text-transform: uppercase;
+}
+.eseva-tracking-controls input:focus {
+  border-color: #1a5b31;
+  box-shadow: 0 0 0 3px rgba(26, 91, 49, 0.10);
+}
+.eseva-tracking-controls button {
+  height: 42px;
+  border: none;
+  border-radius: 8px;
+  padding: 0 16px;
+  background: #1a5b31;
+  color: #fff;
+  font-weight: 700;
+  transition: all 0.2s ease;
+}
+.eseva-tracking-controls button:hover {
+  background: #138808;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(26, 91, 49, 0.22);
+}
+.eseva-tracking-result {
+  margin-top: 10px;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 8px;
+  padding: 12px;
+  background: #fff;
+  border: 1px solid #e8e0d4;
+  border-radius: 10px;
+}
+.eseva-tracking-result div {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  font-size: 12px;
+}
+.eseva-tracking-result span {
+  color: #64748b;
+}
+.eseva-tracking-result strong {
+  color: #173d27;
+}
+.eseva-tracking-result--empty {
+  display: block;
+  color: #b45309;
+  font-size: 13px;
+}
+.eseva-my-bookings {
+  margin-top: 12px;
+}
+.eseva-my-bookings-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 8px;
+  color: #173d27;
+  font-size: 13px;
+}
+.eseva-my-bookings-title span {
+  color: #64748b;
+}
+.eseva-my-bookings-list {
+  display: grid;
+  gap: 8px;
+}
+.eseva-my-bookings-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid #dce9df;
+  border-radius: 10px;
+  background: #fff;
+}
+.eseva-my-bookings-table {
+  width: 100%;
+  min-width: 760px;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+.eseva-my-bookings-table th,
+.eseva-my-bookings-table td {
+  padding: 12px 14px;
+  border-bottom: 1px solid #edf1ee;
+  text-align: left;
+  color: #334155;
+  white-space: nowrap;
+}
+.eseva-my-bookings-table th {
+  background: #f7faf8;
+  color: #173d27;
+  font-size: 12px;
+  font-weight: 800;
+}
+.eseva-my-bookings-table tbody tr:last-child td {
+  border-bottom: none;
+}
+.eseva-my-bookings-table tbody tr:hover {
+  background: #fbfdfb;
+}
+.eseva-booking-status {
+  display: inline-flex;
+  align-items: center;
+  min-height: 24px;
+  padding: 3px 9px;
+  border-radius: 999px;
+  background: #fff7ed;
+  color: #b45309;
+  font-weight: 700;
+  font-size: 12px;
+}
+.eseva-booking-track-button {
+  border: 1px solid #1a5b31;
+  border-radius: 7px;
+  background: #fff;
+  color: #1a5b31;
+  padding: 7px 12px;
+  font-size: 12px;
+  font-weight: 700;
+  transition: all 0.2s ease;
+}
+.eseva-booking-track-button:hover,
+.eseva-booking-track-button:focus-visible {
+  background: #1a5b31;
+  color: #fff;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 10px rgba(26, 91, 49, 0.18);
+}
+.eseva-my-booking-card {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 1.2fr 0.8fr auto;
+  align-items: center;
+  gap: 12px;
+  border: 1px solid #dce9df;
+  border-radius: 10px;
+  background: #fff;
+  padding: 12px 14px;
+  text-align: left;
+  transition: all 0.2s ease;
+}
+.eseva-my-booking-card:hover,
+.eseva-my-booking-card:focus-visible {
+  border-color: #1a5b31;
+  background: #f7fbf8;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(26, 91, 49, 0.10);
+  outline: none;
+}
+.eseva-my-booking-card div {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  font-size: 12px;
+}
+.eseva-my-booking-card div span {
+  color: #64748b;
+}
+.eseva-my-booking-card div strong {
+  color: #173d27;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.eseva-my-booking-card i {
+  color: #1a5b31;
+}
+.eseva-my-bookings-empty {
+  margin-top: 12px;
+  color: #64748b;
+  font-size: 13px;
+}
+.eseva-rich-text p,
+.eseva-rich-text ul,
+.eseva-rich-text ol {
+  margin: 0 0 6px;
+}
+.eseva-rich-text ul,
+.eseva-rich-text ol {
+  padding-left: 18px;
 }
 
 /* ── Content area ── */
@@ -402,6 +734,26 @@
    Responsive
    ═══════════════════════════════════════════════════════════════ */
 @media (max-width: 768px) {
+  .eseva-view-tabs {
+    margin: 18px 12px 14px;
+  }
+  .eseva-tracking-form {
+    align-items: stretch;
+    flex-direction: column;
+  }
+  .eseva-tracking-controls {
+    width: 100%;
+  }
+  .eseva-tracking-controls input {
+    min-width: 0;
+    flex: 1;
+  }
+  .eseva-tracking-result {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .eseva-whatsapp-section {
+    margin: 0 12px 24px;
+  }
   .eseva-hero {
     padding: 36px 16px 32px;
   }
@@ -429,6 +781,34 @@
 }
 
 @media (max-width: 480px) {
+  .eseva-my-booking-card {
+    grid-template-columns: 1fr auto;
+  }
+  .eseva-my-booking-card div:nth-child(2),
+  .eseva-my-booking-card div:nth-child(3),
+  .eseva-my-booking-card div:nth-child(4) {
+    grid-column: 1 / -1;
+  }
+  .eseva-tracking {
+    padding: 0 12px;
+  }
+  .eseva-tracking-controls {
+    flex-direction: column;
+  }
+  .eseva-tracking-controls input,
+  .eseva-tracking-controls button {
+    width: 100%;
+  }
+  .eseva-tracking-result {
+    grid-template-columns: 1fr;
+  }
+  .eseva-whatsapp-section {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .eseva-whatsapp-link {
+    width: 100%;
+  }
   .eseva-hero-tamil {
     font-size: 24px;
   }

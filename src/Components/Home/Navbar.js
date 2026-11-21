@@ -127,10 +127,8 @@ function AppNavbar() {
         <h1 className="logo me-auto nav-logo-wrap">
           <Link to="/" className="nav-brand-link" onClick={closeMenu}>
             <img
-              src="/assets/img/apple-touch-icon.png"
-              width="35"
-              height="40"
-              className="d-inline-block align-top nav-brand-icon"
+              src="/logo.png?v=20261025"
+              className="nav-brand-icon"
               alt="Learn TEK In"
             />
             <span className="brand">LearnTEK<span className="in">.Innovations</span></span>

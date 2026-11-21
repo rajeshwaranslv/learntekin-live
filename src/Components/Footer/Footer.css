@@ -127,10 +127,8 @@
 .ft-logo {
   width: 40px;
   height: 40px;
-  border-radius: 10px;
-  object-fit: contain;
-  background: rgba(255, 255, 255, 0.08);
-  padding: 4px;
+  border-radius: 50%;
+  object-fit: cover;
 }
 
 .ft-logo-text {

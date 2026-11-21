@@ -32,6 +32,7 @@
 #header.nav-modern-header .nav-brand-link {
   display: inline-flex;
   align-items: center;
+  flex: 0 0 auto;
   gap: 7px;
   text-decoration: none;
   transition: transform 0.22s ease;
@@ -42,8 +43,14 @@
 }
 
 #header.nav-modern-header .nav-brand-icon {
-  border-radius: 10px;
+  display: block;
+  width: 42px;
+  height: 42px;
+  flex: 0 0 42px;
+  border-radius: 50%;
+  object-fit: contain;
   box-shadow: 0 6px 16px rgba(9, 61, 36, 0.2);
+  padding: 0;
 }
 
 #header.nav-modern-header .brand {
@@ -62,7 +69,7 @@
 
 #header.nav-modern-header .nav-tagline {
   margin-top: 2px;
-  margin-left: 44px;
+  margin-left: 47px;
   font-size: 10px;
   color: #4a5f54;
   letter-spacing: 0.25px;
@@ -374,8 +381,9 @@
   }
 
   #header.nav-modern-header .nav-brand-icon {
-    width: 30px !important;
-    height: 34px !important;
+    width: 38px !important;
+    height: 38px !important;
+    flex-basis: 38px;
   }
 
   #header.nav-modern-header .brand,

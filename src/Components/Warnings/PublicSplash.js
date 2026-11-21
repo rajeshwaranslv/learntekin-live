@@ -25,9 +25,7 @@ export default function PublicSplash() {
         <div className="ps-logo-wrap" aria-hidden="true">
           <div className="ps-ring ps-ring-outer" />
           <div className="ps-ring ps-ring-inner" />
-          <div className="ps-logo-center">
-            <span className="ps-logo-letter">L</span>
-          </div>
+          <img className="ps-logo-image" src="/logo.png?v=20261025" alt="" />
         </div>
 
         {/* Brand */}

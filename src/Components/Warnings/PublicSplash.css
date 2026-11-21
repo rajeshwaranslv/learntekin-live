@@ -98,24 +98,17 @@
   to { transform: rotate(360deg); }
 }
 
-.ps-logo-center {
+.ps-logo-image {
   position: absolute;
-  inset: 20px;
+  top: 50%;
+  left: 50%;
+  display: block;
+  width: 82px;
+  height: 82px;
+  transform: translate(-50%, -50%);
   border-radius: 50%;
-  background: linear-gradient(135deg, #1a5b31, #2d7a4f);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  box-shadow: 0 0 28px rgba(26, 91, 49, 0.9), inset 0 1px 0 rgba(255,255,255,0.12);
-}
-
-.ps-logo-letter {
-  font-size: 1.6rem;
-  font-weight: 900;
-  color: #fff;
-  letter-spacing: -0.02em;
-  font-family: Arial, sans-serif;
-  text-shadow: 0 2px 8px rgba(0,0,0,0.35);
+  object-fit: contain;
+  z-index: 1;
 }
 
 /* ── Brand ── */

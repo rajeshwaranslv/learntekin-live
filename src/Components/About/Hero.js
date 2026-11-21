@@ -42,6 +42,15 @@ const FLOATING_TAGS = [
   { label: "Git", icon: "bi-git", delay: "0.9s", pos: "bot-right" },
 ];
 
+const getTimeGreeting = () => {
+  const hour = new Date().getHours();
+  if (hour < 5) return "Good night";
+  if (hour < 12) return "Good morning";
+  if (hour < 17) return "Good afternoon";
+  if (hour < 21) return "Good evening";
+  return "Good night";
+};
+
 export default function Hero() {
   useEffect(() => {
     document.title = "Welcome to LearnTEK In";
@@ -76,6 +85,9 @@ export default function Hero() {
       <div className="hero-content-wrap">
         <div className="hero-inner">
           {/* Kicker badge */}
+          <div className="hero-welcome-greeting" data-aos="fade-down" data-aos-delay="0">
+            {getTimeGreeting()}, welcome to Learn TEK In
+          </div>
           <div className="hero-kicker" data-aos="fade-down" data-aos-delay="0">
             <span className="hero-kicker-dot" />
             India's Practical Tech Career Platform

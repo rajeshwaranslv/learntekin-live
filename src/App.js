@@ -24,6 +24,7 @@ import ScrollToTopButton from "./Components/Shared/ScrollToTopButton";
 import { scrollToHash } from "./utils/smoothScroll";
 
 const Hero = lazy(() => import("./Components/About/Hero"));
+const HomepageCarousel = lazy(() => import("./Components/Home/HomepageCarousel"));
 const ThoughtLeadersScreen = lazy(() =>
   import("./Components/About/ThoughtLeadersScreen")
 );
@@ -122,6 +123,7 @@ function AppShell({ showWIPPopup, closeWIPPopup, routeFallback }) {
               render={() => (
                 <>
                   <Hero />
+                  <HomepageCarousel />
                   <ThoughtLeadersScreen />
                 </>
               )}

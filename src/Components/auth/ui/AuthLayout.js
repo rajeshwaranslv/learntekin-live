@@ -48,7 +48,7 @@ function AuthLayout({ formTitle, formSubtitle, children }) {
 
             <div className="auth-ui-logo-card">
               <img
-                src="/assets/img/logo.png"
+                src="/logo.png?v=20261025"
                 alt="LearnTEK"
                 className="auth-ui-logo"
               />
