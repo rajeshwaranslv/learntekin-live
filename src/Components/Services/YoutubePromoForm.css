@@ -51,6 +51,12 @@
   align-items: start;
 }
 
+@media (max-width: 992px) {
+  .yt-promo-section {
+    padding-top: 1rem;
+  }
+}
+
 @media (max-width: 860px) {
   .yt-promo-layout { grid-template-columns: 1fr; }
   .yt-promo-aside { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }

@@ -733,6 +733,12 @@ a.eseva-whatsapp-link:visited {
 /* ═══════════════════════════════════════════════════════════════
    Responsive
    ═══════════════════════════════════════════════════════════════ */
+@media (max-width: 992px) {
+  .eseva-page {
+    padding-top: 1rem;
+  }
+}
+
 @media (max-width: 768px) {
   .eseva-view-tabs {
     margin: 18px 12px 14px;

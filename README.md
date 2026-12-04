@@ -1,5 +1,26 @@
 # Getting Started with Create React App
 
+## Run the full local stack
+
+From this directory, run `npm run dev:stack` to start the backend and both
+frontend Vite servers together. The frontends proxy API and upload requests to
+the local backend on port 5000. Press Ctrl+C to stop all three services.
+
+The script expects `ltin-admin` beside this project and the backend at
+`../../../../repos/chatify-master/ltin-BE`. Override those locations with
+`LTIN_ADMIN_DIR` and `LTIN_BE_DIR`, or change the backend port with
+`LTIN_BE_PORT`.
+
+## Build and deploy both Firebase Hosting sites
+
+From this directory, run `npm run deploy:hosting`. It builds the public site and
+admin app, then deploys each using its own Firebase Hosting configuration. Sign
+in with the Firebase CLI first by running `firebase login`.
+
+The backend is hosted separately on Render and is not deployed by this command.
+Override the admin app location with `LTIN_ADMIN_DIR` if it is not beside this
+project.
+
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
 ## Available Scripts

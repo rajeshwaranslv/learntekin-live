@@ -511,11 +511,18 @@
   .hero-chip--c { display: none; }
 }
 
+@media (max-width: 992px) {
+  #hero {
+    margin-top: -72px;
+    padding-top: 72px;
+  }
+}
+
 /* ── Mobile landscape ── */
 @media (max-width: 768px) {
   #hero {
-    margin-top: -126px;
-    padding-top: 126px;
+    margin-top: -72px;
+    padding-top: 72px;
     min-height: clamp(520px, 64svh, 640px);
   }
 
